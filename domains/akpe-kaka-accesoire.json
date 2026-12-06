@@ -1,0 +1,11 @@
+{
+  "owner": {
+    "username": "Corneiluis",
+    "email": "kpokacorneille@gmail.com"
+  },
+  "subdomain": "akpe-kaka-accessoires",
+  "record": {
+    "CNAME": "akpekakaaccessoire.netlify.app"
+  },
+  "proxied": false
+}
